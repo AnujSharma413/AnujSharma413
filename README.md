@@ -1,32 +1,63 @@
-## 💫 About Me:
-Hi, I'm Anuj Sharma👋  <br>A third-year B.Tech student and aspiring software developer.<br><br>- 💻 Currently building projects using Java, Spring Boot  <br>- 🚀 Focused on becoming a strong backend developer  <br>- 📚 Learning Data Structures & Algorithms and system design fundamentals  <br>- 🤝 Open to collaboration on real-world projects and open source  <br>- 🎯 Goal: Crack a good software engineering role with strong problem-solving skills  <br><br>💬 Ask me about Java, backend development, or anything I’m currently learning  <br>⚡ Fun fact: I prefer building things over just watching tutorials
+
+# Hi, I'm Anuj Sharma 👋
+
+### Java Backend Developer | Spring Boot | REST APIs
+
+I'm a B.Tech Computer Science student focused on building backend applications using Java and Spring Boot.
+
+I enjoy understanding how applications work behind the scenes — from designing REST APIs and managing databases to implementing authentication and application security.
+
+- 💻 Building backend applications with **Java and Spring Boot**
+- 🔐 Learning **Spring Security, JWT Authentication and Role-Based Access Control**
+- 🗄️ Working with **PostgreSQL, MySQL, Hibernate and JPA**
+- 🐳 Exploring **Docker and backend application deployment**
+- 🧠 Practicing **Data Structures & Algorithms**
+- 🤖 Exploring **AI Automation with n8n**
+- 🤝 Interested in collaborating on real-world projects and open-source contributions
+
+**Current Goal:** Become a skilled backend developer by building practical projects and strengthening problem-solving skills.
 
 ---
+
 ### 🚀 Tech Stack
 
-#### **Backend Development**  
+#### Backend Development
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=Spring%20Boot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=Hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/-REST-02569B?logo=rest&logoColor=white&style=flat)
-![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat-square&logo=apache-tomcat&logoColor=black)
-![JWT](https://img.shields.io/badge/-JWT-000000?logo=jsonwebtokens&logoColor=white&style=flat)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
 
-#### **Databases**  
+#### Databases
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-#### **Tools & DevOps**  
+#### Tools & Technologies
 
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=flat)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=flat)
-![Insomnia](https://img.shields.io/badge/Insomnia-black?style=flat-square&logo=insomnia&logoColor=5849BE)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat-square&logo=Apache%20Maven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=flat-square&logo=insomnia&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+
+#### Currently Exploring
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![AI Automation](https://img.shields.io/badge/AI%20Automation-412991?style=flat-square)
+
+---
+
+### 📂 Featured Projects
+
+- **[Hotel Booking Application](https://github.com/AnujSharma413)** – Backend application using Java, Spring Boot and PostgreSQL.
+- **[Community Safety Alert](https://github.com/AnujSharma413/community-safety-alert-backend)** – Backend application using Spring Boot, MySQL and JWT-based authentication.
+- **[Job Portal REST API](https://github.com/AnujSharma413)** – Backend application using Spring Boot, Spring Data JPA and PostgreSQL.
 
 ---
 
@@ -39,9 +70,9 @@ Hi, I'm Anuj Sharma👋  <br>A third-year B.Tech student and aspiring software d
   <a href="https://leetcode.com/u/AnujSharma06/">
     <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/96/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" width="50" alt="LeetCode"/>
   </a>
- <a href="https://www.geeksforgeeks.org/user/anujsharjvs5/" target="_blank">
-  <img src="https://img.shields.io/badge/-298D46?style=flat-square&logo=geeksforgeeks&logoColor=white" width="40" height="40" alt="GFG" style="margin: 5px;"/>
-</a>
+  <a href="https://www.geeksforgeeks.org/user/anujsharjvs5/">
+    <img src="https://img.shields.io/badge/GFG-298D46?style=flat-square&logo=geeksforgeeks&logoColor=white" height="40" alt="GeeksforGeeks"/>
+  </a>
   <a href="mailto:anujsharmajan06@gmail.com">
     <img src="https://img.icons8.com/3d-fluency/94/gmail.png" width="50" alt="Gmail"/>
   </a>
@@ -54,21 +85,18 @@ Hi, I'm Anuj Sharma👋  <br>A third-year B.Tech student and aspiring software d
 
 ### 📊 GitHub Analytics
 
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=AnujSharma413&show_icons=true&theme=radical&hide_border=true&count_private=true&cache_seconds=1800" height="195px" />
-    </td>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnujSharma413&theme=radical&hide_border=true&count_private=true&cache_seconds=1800" height="195px" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AnujSharma413&show_icons=true&theme=radical&hide_border=true" height="180"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnujSharma413&theme=radical&hide_border=true" height="180"/>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnujSharma413&theme=react-dark&hide_border=true&area=true&count_private=true&cache_seconds=1800" width="90%"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnujSharma413&theme=react-dark&hide_border=true&area=true" width="95%"/>
+</p>
+
 ---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <i>"First understand the problem, then build the solution."</i>
+</p>
+
